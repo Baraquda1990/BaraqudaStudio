@@ -4,6 +4,8 @@ import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils";
 
+import Header from "../components/Header/Header";
+import Footer from "../components/Footer/Footer";
 const manropeHeading = Manrope({subsets:['latin'],variable:'--font-heading'});
 
 const montserrat = Montserrat({subsets:['latin'],variable:'--font-sans'})
@@ -24,8 +26,12 @@ export default function RootLayout({
       suppressHydrationWarning
       className={cn("antialiased", fontMono.variable, "font-sans", montserrat.variable, manropeHeading.variable)}
     >
-      <body>
-        <ThemeProvider>{children}</ThemeProvider>
+      <body className="bg-[#eff6fc] min-h-screen flex flex-col">
+        <ThemeProvider>
+          <Header/>
+          {children}
+          <Footer/>
+        </ThemeProvider>
       </body>
     </html>
   )
