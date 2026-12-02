@@ -6,7 +6,8 @@ import Case02 from "@/public/Case02.jpg"
 import Case03 from "@/public/Case03.jpg"
 import { CaseItem } from "./CaseItem"
 import { CaseItemProps } from "./CaseItem"
-
+import AnimatedCounter from "../AnimatedCounter"
+import Typewriter from "../Typewriter"
 const Cases:CaseItemProps[]=[
     {
         imgSrc:Case01.src,
@@ -15,16 +16,19 @@ const Cases:CaseItemProps[]=[
         desc:"Обновивли имидж, увеличили количество заявок и повысили доверие к бренду.",
         footer:[
             {
+            key:1,
             icon:RiBarChartFill,
-            name:"+180%",
+            name:(<AnimatedCounter value={180} prefix="+" suffix="%" duration={1.5}/>),
             desc:"рост заявок"
             },
-                        {
+            {
+            key:2,
             icon:RiUserLine,
-            name:"в 3 раза",
+            name:(<AnimatedCounter value={3} prefix="в " suffix=" раза" duration={1.5}/>),
             desc:"больше клиентов"
             },
-                        {
+            {
+            key:3,
             icon:RiSettings5Line,
             name:"Удобное",
             desc:(<>управ-<br/>ление</>)
@@ -38,16 +42,19 @@ const Cases:CaseItemProps[]=[
         desc:"Разработали современный интернет-магазин с удобной навигацией и оплатой.",
         footer:[
             {
+            key:4,
             icon:RiShoppingCartLine,
-            name:"+220%",
+            name:(<AnimatedCounter value={220} prefix="+" suffix="%" duration={1.5}/>),
             desc:"рост продаж"
             },
-                        {
+            {
+            key:5,
             icon:RiFlashlightLine,
-            name:"-40%",
+            name:(<AnimatedCounter value={40} prefix="-" suffix="%" duration={1.5}/>),
             desc:"снижение отказов"
             },
-                        {
+            {
+            key:6,
             icon:RiGroupLine,
             name:"Удобная",
             desc:(<>админ-<br/>панель</>)
@@ -61,18 +68,21 @@ const Cases:CaseItemProps[]=[
         desc:"Создали удобный сервис для автоматизации работы отдела продаж.",
         footer:[
             {
+            key:7,
             icon:RiBarChartFill,
-            name:"+150%",
+            name:(<AnimatedCounter value={150} prefix="+" suffix="%" duration={1.5}/>),
             desc:(<>эффек-<br/>тивность</>)
             },
-                        {
+            {
+            key:8,
             icon:RiTimeLine,
-            name:"-60%",
+            name:(<AnimatedCounter value={60} prefix="-" suffix="%" duration={1.5}/>),
             desc:"времени на рутину"
             },
-                        {
+            {
+            key:9,
             icon:RiGroupLine,
-            name:"500+",
+            name:(<AnimatedCounter value={500} suffix="+" duration={1.5}/>),
             desc:(<>активных пользова-<br/>телей</>)
             }
         ]
@@ -81,18 +91,11 @@ const Cases:CaseItemProps[]=[
 export default function Case(){
     return(
         <section className="flex flex-col my-5 space-y-4 mt-[50px] mx-3">
-            <div className="grid grid-cols-1 xl:grid-cols-6 items-center">
-                <div className="xl:col-span-4">
-                    <p className="uppercase tracking-wider text-[#1171f1] font-semibold dark:text-[#4dc1ff] text-sm lg:text-lg">Избранные кейсы</p>
-                    <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mt-2">Подробные кейсы с результатами</h2>
-                </div>
-                <div className="justify-self-end xl:col-span-2">
-                    <Link href="" className="justify-self-center text-lg font-semibold flex text-sm xl:text-lg px-5 py-3 md:px-7 md:py-4 mt-3
-                    items-center gap-2 rounded-full text-[#0073fe] border-2 border-[#9ec8fc]
-                    hover:bg-[#0073fe] transition duration-200 transform w-fit
-                    hover:border-[#0073fe] hover:text-white dark:text-white dark:border-white dark:bg-[#2a2a2c] dark:hover:bg-[#0073fe]">Все кейсы <RiArrowRightLine size={25}/>
-                    </Link>
-                </div>
+            <div>
+                <p className="uppercase tracking-wider text-[#1171f1] font-semibold dark:text-[#4dc1ff] text-sm lg:text-lg">
+                    <Typewriter text="Избранные кейсы"/>
+                </p>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mt-2">Подробные кейсы с результатами</h2>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 my-5 gap-3">
                 {Cases.map((item,index)=>(

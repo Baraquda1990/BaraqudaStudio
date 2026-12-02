@@ -15,7 +15,7 @@ export default function ThemeToggle() {
 
     return (
         <Button
-            className="px-4 py-6 lg:px-5 lg:py-7 rounded-full w-fit bg-white dark:bg-black hover:bg-gray-100 dark:hover:bg-gray-800 opacity-80"
+            className="px-4 py-6 lg:px-5 lg:py-7 rounded-full w-fit bg-white dark:bg-black hover:bg-gray-100 active:bg-gray-100 dark:hover:bg-gray-800 dark:active:bg-gray-800 opacity-80"
             variant="outline"
             aria-label="Переключить тему"
             onClick={() => {

@@ -7,18 +7,25 @@ import OurTeam from "@/components/About/OurTeam"
 import Competence from "@/components/About/Competence"
 import HowWeWorkAbout from "@/components/About/HowWeWork"
 import Order from "@/components/Main/Order"
+import Reveal from "@/components/Reveal"
 export default function Page(){
     return(
-        <main className="max-w-[1260px] mx-auto flex-1">
+        <main className="max-w-[1260px] mx-auto flex-1 pt-[100px]">
             <BanerAbout/>
             <WhoWeAre/>
             <OurApproach/>
             <Rezult/>
             <ChooseUs/>
-            <OurTeam/>
-            <Competence/>
+            <Reveal>
+                <OurTeam/>
+            </Reveal>
+            <Reveal>
+                <Competence/>
+            </Reveal>
             <HowWeWorkAbout/>
-            <Order/>
+            <Reveal>
+                <Order/>
+            </Reveal>
         </main>
     )
 }

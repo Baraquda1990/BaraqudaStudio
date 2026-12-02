@@ -1,18 +1,21 @@
 import programmer01 from "@/public/programmer01.jpg"
 import programmer02 from "@/public/programmer02.jpg"
 import Image from "next/image"
+import Typewriter from "../Typewriter"
 export default function OurTeam(){
     return(
         <section className="flex flex-col my-5 mt-[50px] mx-3">
-            <p className="uppercase tracking-wider text-[#1171f1] font-semibold dark:text-[#4dc1ff] text-sm lg:text-lg">Наша команда</p>
+            <p className="uppercase tracking-wider text-[#1171f1] font-semibold dark:text-[#4dc1ff] text-sm lg:text-lg">
+                <Typewriter text="Наша команда"/>
+            </p>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mt-2">Эксперты, которые делают ваш проект успешным</h2>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-2 mt-6">
                 <div className="flex flex-col sm:flex-row space-x-2 bg-white rounded-2xl px-2 py-2 dark:bg-transparent dark:border-2">
-                    <Image src={programmer01} alt="Алексей Сорокин"
+                    <Image src={programmer01} alt="Данил Суров"
                     className="rounded-3xl ps-2 py-3 w-44 h-44 self-center sm:self-start"/>
                     <div className="flex flex-col justify-center">
-                        <h3 className="font-bold">Алексей Сорокин</h3>
+                        <h3 className="font-bold">Данил Суров</h3>
                         <p className="text-sm text-gray-800 dark:text-gray-300">Сооснователь, технический директор</p>
                         <p className="text-sm text-gray-600 mt-2 dark:text-gray-300">
                             Отвечает за архитектуру решений, разработку и автоматизацию процессов.

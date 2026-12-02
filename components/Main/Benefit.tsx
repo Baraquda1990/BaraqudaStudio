@@ -1,5 +1,5 @@
-import { RiBarChartGroupedLine,RiFlashlightLine,RiGroupLine,RiShieldCheckLine } from "@remixicon/react"
-import { div } from "motion/react-client"
+import { RiBarChartGroupedLine,RiFlashlightLine,RiGroupLine,RiShieldCheckLine} from "@remixicon/react"
+import AnimatedCounter from "../AnimatedCounter"
 export default function Benefit(){
     return(
         <div className="mx-2 md:mx-8">
@@ -11,7 +11,7 @@ export default function Benefit(){
                     <RiBarChartGroupedLine size={35}/>
                 </div>
                 <div>
-                    <h5 className="font-bold text-xl">50+</h5>
+                    <h5 className="font-bold text-xl"><AnimatedCounter value={50} suffix="+" duration={1.5}/></h5>
                     <p className="text-[#414b5c] dark:text-gray-300 md:text-md">реализованных <br className="hidden md:block"/>проектов</p>
                 </div>
             </div>
@@ -29,7 +29,7 @@ export default function Benefit(){
                     <RiGroupLine size={35}/>
                 </div>
                 <div>
-                    <h5 className="font-bold text-xl">100%</h5>
+                    <h5 className="font-bold text-xl"><AnimatedCounter value={100} suffix="%" duration={1.5}/></h5>
                     <p className="text-[#414b5c] dark:text-gray-300">индивидуальный <br className="hidden md:block"/>подход</p>
                 </div>
             </div>

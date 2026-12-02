@@ -3,7 +3,7 @@ import { Geist, Geist_Mono, Montserrat, Manrope } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils";
-
+import { Toaster } from "@/components/ui/sonner"
 import Header from "../components/Header/Header";
 import HeaderMobile from "@/components/Header/Header_mobile";
 import Footer from "../components/Footer/Footer";
@@ -33,6 +33,7 @@ export default function RootLayout({
           <Header/>
           {children}
           <Footer/>
+          <Toaster position="top-right" richColors />
         </ThemeProvider>
       </body>
     </html>

@@ -6,7 +6,7 @@ export default function Menu(){
     return(
     <nav>
         <ul className="ms-2 lg:ms-15 flex xl:text-lg xl:text-md text-sm  font-medium
-    [&>li]:mx-2 lg:[&>li]:mx-5 [&>li:hover]:text-[#4ca2fd] dark:[&>li:hover]:text-[#4dc1ff] [&>li>a]:block
+    [&>li]:mx-2 lg:[&>li]:mx-5 [&>li:hover]:text-[#4ca2fd] [&>li:active]:text-[#4ca2fd] dark:[&>li:hover]:text-[#4dc1ff] dark:[&>li:active]:text-[#4dc1ff] [&>li>a]:block
     [&>li>a]:pb-2 pt-2 [&>li>a:hover]:font-bold
     [&>li>a]:transition [&>li>a]:duration-200 [&>li>a]:transform">
             <li>

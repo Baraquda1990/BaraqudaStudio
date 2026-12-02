@@ -21,7 +21,7 @@ export default function PortfolioCard({imgSrc,cardTitle,cardDesc,href}:Portfolio
         <CardAction>
             <Link href={href} className="justify-self-center text-lg font-semibold flex 
                 items-center gap-2 p-3 rounded-full text-[#0073fe] border-2 border-[#9ec8fc]
-                hover:bg-[#0073fe] transition duration-200 transform w-fit
+                hover:bg-[#0073fe] active:bg-[#0073fe] transition duration-200 transform w-fit
                 hover:border-[#0073fe] hover:text-white dark:text-white dark:border-white"
                 target="_blank" rel="noopener noreferrer"><RiArrowRightLine size={25}/>
             </Link>
