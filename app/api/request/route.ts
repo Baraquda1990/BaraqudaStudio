@@ -34,7 +34,7 @@ export async function POST(request: NextRequest) {
       console.error("Missing Resend environment variables");
 
       return NextResponse.json(
-        { error: "Ошибка конфигурации сервера" },
+        { success: false, message: "Ошибка конфигурации сервера" },
         { status: 500 }
       );
     }
@@ -48,8 +48,9 @@ export async function POST(request: NextRequest) {
     if (!validation.success) {
       return NextResponse.json(
         {
-          error: "Проверьте корректность заполнения формы",
-          details: validation.error.flatten().fieldErrors,
+          success: false,
+          message: "Проверьте корректность заполнения формы",
+          errors: validation.error.flatten().fieldErrors,
         },
         { status: 400 }
       );
@@ -99,7 +100,7 @@ export async function POST(request: NextRequest) {
       console.error("Resend error:", error);
 
       return NextResponse.json(
-        { error: "Не удалось отправить заявку" },
+       { success: false, message: "Не удалось отправить заявку" },
         { status: 502 }
       );
     }
@@ -113,7 +114,7 @@ export async function POST(request: NextRequest) {
     console.error("Request API error:", error);
 
     return NextResponse.json(
-      { error: "Внутренняя ошибка сервера" },
+      { success: false, message: "Внутренняя ошибка сервера" },
       { status: 500 }
     );
   }

@@ -1,13 +1,13 @@
 import Link from "next/link"
 import { RiArrowRightLine,RiPhoneLine,RiMailLine,RiTelegram2Line,RiMapPinLine,RiBubbleChartLine,
     RiInstagramLine,RiYoutubeLine,RiBehanceLine,RiGlobalLine,RiWhatsappLine,RiMailSendLine } from "@remixicon/react"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
 import { Button } from "../ui/button"
-import SubmitRequest from "@/components/SubmitRequest"
+import SubmitRequest from "@/components/Modal/SubmitRequest"
 export default function OurContactDetails(){
     const btnTrgr=(
-        <Button className="justify-self-center font-semibold flex text-sm xl:text-lg px-5 py-3 md:px-7 md:py-7 mt-3
+        <Button className="justify-self-center font-semibold flex text-sm xl:text-lg px-7 py-7 mt-3
             items-center gap-2 rounded-full text-[#0073fe] border-2 border-[#9ec8fc] bg-transparent
             hover:bg-[#0073fe] active:bg-[#0073fe] transition duration-200 transform w-fit cursor-pointer
             hover:border-[#0073fe] hover:text-white dark:text-white dark:border-white dark:bg-[#2a2a2c] 

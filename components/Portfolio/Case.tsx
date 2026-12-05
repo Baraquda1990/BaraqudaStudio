@@ -6,8 +6,8 @@ import Case02 from "@/public/Case02.jpg"
 import Case03 from "@/public/Case03.jpg"
 import { CaseItem } from "./CaseItem"
 import { CaseItemProps } from "./CaseItem"
-import AnimatedCounter from "../AnimatedCounter"
-import Typewriter from "../Typewriter"
+import AnimatedCounter from "../Animate/AnimatedCounter"
+import Typewriter from "../Animate/Typewriter"
 const Cases:CaseItemProps[]=[
     {
         imgSrc:Case01.src,

@@ -1,8 +1,8 @@
 import Link from "next/link"
 import { RiBarChartFill,RiTrophyLine,RiGroupLine,RiTimeLine } from "@remixicon/react"
-import Reveal from "../Reveal"
-import AnimatedCounter from "../AnimatedCounter"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import AnimatedCounter from "../Animate/AnimatedCounter"
+import Typewriter from "../Animate/Typewriter"
 export default function Rezult(){
     return(
         <section className="flex flex-col my-5 space-y-4 mt-[50px] mx-3">

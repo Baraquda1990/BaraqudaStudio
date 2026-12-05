@@ -1,12 +1,12 @@
 import Link from "next/link"
 import { RiArrowRightLine,RiComputerLine,RiSpaceShipLine,RiShoppingBasketLine,RiGroupLine,RiSmartphoneLine,RiRecycleLine,RiEqualizerLine,RiPuzzleLine,RiFileList2Line,RiSettings5Line,RiTelegram2Line,RiDatabase2Line } from "@remixicon/react"
-import Typewriter from "../Typewriter"
-import Reveal from "../Reveal"
+import Typewriter from "../Animate/Typewriter"
+import Reveal from "../Animate/Reveal"
 import { Button } from "../ui/button"
-import SubmitRequest from "@/components/SubmitRequest"
+import SubmitRequest from "@/components/Modal/SubmitRequest"
 export default function ServicesServices(){
     const btnTrgrConsultation=(
-        <Button className="justify-self-center text-lg font-semibold flex text-sm xl:text-lg px-5 py-3 md:px-7 md:py-7 mt-3
+        <Button className="justify-self-center text-lg font-semibold flex text-sm xl:text-lg px-7 py-7 mt-3
         items-center gap-2 rounded-full text-[#0073fe] border-2 border-[#9ec8fc] bg-transparent cursor-pointer
         hover:bg-[#0073fe] active:bg-[#0073fe] transition duration-200 transform w-fit
         hover:border-[#0073fe] hover:text-white dark:text-white dark:border-white 

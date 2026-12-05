@@ -1,8 +1,8 @@
 import Link from "next/link"
 import { RiArrowRightLine,RiComputerLine,RiSpaceShipLine,RiShoppingBasketLine,RiRecycleLine,RiPuzzleLine,RiSettings5Line } from "@remixicon/react"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
-import SubmitRequest from "@/components/SubmitRequest"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
+import SubmitRequest from "@/components/Modal/SubmitRequest"
 import { Button } from "../ui/button"
 export default function Services(){
     const btnTrgr=(<Button className="flex mt-3 text-[#0073fe] font-semibold absolute bottom-6

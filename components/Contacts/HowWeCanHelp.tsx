@@ -1,5 +1,5 @@
 import { RiDiamondLine,RiComputerLine,RiShoppingCart2Line,RiWebhookLine,RiTelegram2Line,RiSmartphoneLine,RiGroupLine,RiLightbulbLine } from "@remixicon/react"
-import Reveal from "../Reveal"
+import Reveal from "../Animate/Reveal"
 export default function HowWeCanHelp(){
     return(
         <section className="flex flex-col my-5 space-y-2 bg-white rounded-3xl h-full dark:bg-transparent dark:border-2">

@@ -2,13 +2,13 @@ import Image from "next/image"
 import baner from "@/public/baner.png"
 import Link from "next/link"
 import { RiArrowRightLine,RiArrowRightSFill,RiBarChartGroupedLine } from "@remixicon/react"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
 import { Button } from "../ui/button"
-import SubmitRequest from "@/components/SubmitRequest"
+import SubmitRequest from "@/components/Modal/SubmitRequest"
 export default function Baner(){
     const bntTrgr=(<Button className="justify-self-center text-md font-semibold flex cursor-pointer
-                                    items-center gap-2 px-7 py-7 bg-[#0073fe] rounded-4xl text-white
+                                    items-center gap-2 mt-4 md:mt-0 px-7 py-7 bg-[#0073fe] rounded-4xl text-white
                                     hover:bg-[#02a8fe] active:bg-[#02a8fe] transition duration-200 transform"
                     >Обсудить проект <RiArrowRightLine size={25}/></Button>)
     return(
@@ -20,7 +20,7 @@ export default function Baner(){
             <p className="text-sm lg:text-lg uppercase tracking-wider text-[#1171f1] font-semibold dark:text-[#4dc1ff]">
                 <Typewriter text="Сайты, которые развивают бизнес"/>
             </p>
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold">Создание сайтов для бизнеса</h1>
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mt-3 mb-15">Сайт под ключ</h1>
             <p className="lg:text-lg/8 md:max-w-[500px] mt-5 dark:text-gray-300">
                 Разрабатываем современные сайты для команий:
                 от лендингов до сложных web-проектов. Продуманный 

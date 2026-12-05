@@ -1,6 +1,6 @@
 import { RiArrowRightLine,RiArrowDownLine } from "@remixicon/react"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
 export default function HowWeWork(){
     return(
         <section className="flex flex-col mt-8 mb-15 mx-3">

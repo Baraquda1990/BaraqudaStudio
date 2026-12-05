@@ -4,9 +4,14 @@ import { useState } from "react"
 import PortfolioCard from "../Main/PortfolioCard"
 import { PortfolioCardProps } from "../Main/PortfolioCard"
 import { motion, AnimatePresence } from "motion/react"
-import i1 from "@/public/01.jpg"
-import i2 from "@/public/02.jpg"
-import i3 from "@/public/03.jpg"
+import i1 from "@/public/project-1.jpg";
+import i2 from "@/public/01.jpg";
+import i3 from "@/public/project_04.jpg";
+import i4 from "@/public/project_03.jpg";
+import i5 from "@/public/project_auto.jpg";
+import i6 from "@/public/03.jpg";
+import i7 from "@/public/02.jpg";
+import i8 from "@/public/project_08.jpg";
 
 type dynamicType="All"|"CorpSite"|"Lending"|"InterShop"|"Auto"|"App"
 
@@ -17,8 +22,8 @@ type dynamicDataType={
 }
 const dynamicData:dynamicDataType[]=[
     {key:1,state:"All",name:"Все"},
-    {key:2,state:"CorpSite",name:(<>Корпоративные <br className="sm:hidden"/>сайты</>)},
-    {key:3,state:"Lending",name:"Лендинги"},
+    /*{key:2,state:"CorpSite",name:(<>Корпоративные <br className="sm:hidden"/>сайты</>)},*/
+    {key:3,state:"Lending",name:"Сайты компаний"},
     {key:4,state:"InterShop",name:(<>Интернет-<br className="sm:hidden"/>магазины</>)},
     {key:5,state:"Auto",name:"Автоматизация"},
     {key:6,state:"App",name:"Приложения"}
@@ -30,7 +35,7 @@ type dynamicCardtype={
     state:dynamicType
     portfolioCard:PortfolioCardProps
 }
-const dynamicCard:dynamicCardtype[]=[
+{/*const dynamicCard:dynamicCardtype[]=[
     {key:1,state:"InterShop",portfolioCard:{
         imgSrc:i1.src,
         cardTitle:"Сайт детской одежды",
@@ -49,7 +54,89 @@ const dynamicCard:dynamicCardtype[]=[
         cardDesc:"Лендинг",
         href:"https://baraquda1990.github.io/finOnePage/"
     }},
-]
+]*/}
+const dynamicCard: dynamicCardtype[] = [
+  {
+    key: 1,
+    state: "Lending",
+    portfolioCard: {
+      imgSrc: i1.src,
+      cardTitle: "AppSosa",
+      cardDesc: "Сайт-визитка",
+      href: "https://appsosa.am",
+    },
+  },
+  {
+    key: 2,
+    state: "InterShop",
+    portfolioCard: {
+      imgSrc: i2.src,
+      cardTitle: "AltairKids",
+      cardDesc: "Интернет-магазин детской одежды",
+      href: "https://altairkids.shop",
+    },
+  },
+  {
+    key: 3,
+    state: "App",
+    portfolioCard: {
+      imgSrc: i3.src,
+      cardTitle: "Eat Me",
+      cardDesc: "Мобильное приложение",
+      href: "https://play.google.com/store/apps/details?id=am.appsosa.app&hl=ru",
+    },
+  },
+  {
+    key: 4,
+    state: "App",
+    portfolioCard: {
+      imgSrc: i4.src,
+      cardTitle: "Math Puzzle",
+      cardDesc: "Математическая веб-игра",
+      href: "https://mathpuzzle.fun",
+    },
+  },
+{
+  key: 5,
+  state: "Auto",
+  portfolioCard: {
+    imgSrc: i5.src,
+    cardTitle: "PythonScripts",
+    cardDesc: "Python, Selenium и автоматизация браузера",
+    href: "https://github.com/Baraquda1990/PythonScripts",
+  },
+},
+  {
+    key: 6,
+    state: "Lending",
+    portfolioCard: {
+      imgSrc: i6.src,
+      cardTitle: "FinOnePage",
+      cardDesc: "Лендинг для кредитного брокера",
+      href: "https://baraquda1990.github.io/finOnePage/",
+    },
+  },
+  {
+    key: 7,
+    state: "InterShop",
+    portfolioCard: {
+      imgSrc: i7.src,
+      cardTitle: "RentDecor",
+      cardDesc: "Интернет-магазин аренды декора",
+      href: "http://85.29.147.68/",
+    },
+  },
+  {
+    key: 8,
+    state: "App",
+    portfolioCard: {
+      imgSrc: i8.src,
+      cardTitle: "BetSignals",
+      cardDesc: "Аналитика игровых событий",
+      href: "https://github.com/Baraquda1990/betsignals",
+    },
+  },
+];
 
 export default function DynamicViewer(){
     const [dynamicState,setDynamicState]=useState<dynamicType>("All")

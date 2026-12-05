@@ -3,7 +3,7 @@ import Image from "next/image"
 import banerServices from "@/public/banerServices.png"
 import BreadcrumbServices from "./Breadcrumb"
 import { RiDiamondLine,RiSettings5Line,RiShieldLine,RiBarChart2Line } from "@remixicon/react"
-import Reveal from "@/components/Reveal"
+import Reveal from "@/components/Animate/Reveal"
 export default function BanerServices(){
     return(
         <section className="flex flex-col my-5 space-y-5 md:mt-[60px] px-8">

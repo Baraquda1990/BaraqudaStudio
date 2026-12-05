@@ -3,8 +3,8 @@ import Image from "next/image"
 import banerPortfolio from "@/public/banerPortfolio.png"
 import BreadcrumbPortfolio from "./Breadcrumb"
 import { RiVipDiamondLine,RiTrophyLine,RiGroupLine,RiBarChart2Line } from "@remixicon/react"
-import Reveal from "@/components/Reveal"
-import AnimatedCounter from "../AnimatedCounter"
+import Reveal from "@/components/Animate/Reveal"
+import AnimatedCounter from "../Animate/AnimatedCounter"
 export default function BanerPortfolio(){
     return(
         <section className="flex flex-col my-5 space-y-5 mt-[60px] px-8">

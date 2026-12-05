@@ -5,16 +5,23 @@ import { Input } from "@/components/ui/input"
 import { Select,SelectContent,SelectGroup,SelectItem,SelectLabel,SelectTrigger,SelectValue,} from "@/components/ui/select"
 import { Textarea } from "@/components/ui/textarea"
 import { Button } from "../ui/button"
+import { toast } from "sonner"
 export default function SubmitRequest(){
     const [loading, setLoading] = useState(false)
+    const [selectedProject, setSelectedProject] = useState("")
     async function handleSubmit(e: FormEvent<HTMLFormElement>) {
+        const form = e.currentTarget
         e.preventDefault()
         const formData = new FormData(e.currentTarget)
+        if (!selectedProject) {
+            toast.error("Выберите тип проекта")
+            return
+        }
         const data = {
             name: formData.get("name"),
             phone: formData.get("phone"),
             email: formData.get("email"),
-            projectType: formData.get("projectType"),
+            projectType: selectedProject,
             description: formData.get("description"),
         }
         try {
@@ -26,14 +33,32 @@ export default function SubmitRequest(){
                 },
                 body: JSON.stringify(data),
             })
+            const result = await response.json()
             if (!response.ok) {
-                throw new Error("Ошибка отправки")
+                const firstError = Object.values(result.errors ?? {})
+                    .flat()
+                    .find((error): error is string => typeof error === "string");
+
+                throw new Error(
+                    firstError || result.message || "Ошибка отправки заявки"
+                )
             }
-            alert("Заявка успешно отправлена!")
-            e.currentTarget.reset()
+            toast.success("Заявка успешно отправлена!", {
+                description: "Мы свяжемся с вами в ближайшее время.",
+            })
+            form.reset()
+            setSelectedProject("")
         } catch (error) {
-            alert("Не удалось отправить заявку")
-            console.error(error)
+            console.error("Submit request error:", error);
+
+            toast.error(
+                error instanceof Error
+                ? error.message
+                : "Не удалось отправить заявку",
+                {
+                description: "Попробуйте ещё раз немного позже.",
+                }
+            )
         } finally {
             setLoading(false)
         }
@@ -52,20 +77,30 @@ export default function SubmitRequest(){
                     dark:bg-[#2a2a2c] dark:border-gray-200 dark:text-gray-200 dark:border-1 dark:placeholder:text-border-gray-200" />
                     <Input name="email" type="email" required placeholder="E-mail *" className="px-5 py-6 bg-white border-2 border-[#e9f3fd]
                     dark:bg-[#2a2a2c] dark:border-gray-200 dark:text-gray-200 dark:border-1 dark:placeholder:text-border-gray-200" />
-                    <Select name="projectType" required>
+                    <Select name="projectType" required value={selectedProject} onValueChange={(value) => setSelectedProject(value ?? "")}>
                     <SelectTrigger className="px-5 py-6 bg-white border-2 border-[#e9f3fd] w-full
                     dark:bg-[#2a2a2c] dark:border-gray-200 dark:text-gray-200 dark:border-1 dark:placeholder:text-border-gray-200">
                         <SelectValue placeholder="Тип проекта" />
                     </SelectTrigger>
                     <SelectContent>
                         <SelectGroup>
-                        <SelectLabel>Тип проекта</SelectLabel>
+                        <SelectItem value="Лендинг">Лендинг</SelectItem>
                         <SelectItem value="Сайт визитка">Сайт визитка</SelectItem>
-                        <SelectItem value="Интеренет магазин">Интеренет магазин</SelectItem>
+                        <SelectItem value="Интернет магазин">Интернет магазин</SelectItem>
                         <SelectItem value="Сайт каталог">Сайт каталог</SelectItem>
                         <SelectItem value="Корпоративные сайты">Корпоративные сайты</SelectItem>
                         <SelectItem value="Автоматизация">Автоматизация</SelectItem>
                         <SelectItem value="Мобильная разработка">Мобильная разработка</SelectItem>
+                        <SelectItem value="Десктопные приложения">Десктопные приложения</SelectItem>
+                        <SelectItem value="Редизайн сайтов">Редизайн сайтов</SelectItem>
+                        <SelectItem value="Интеграции">Интеграции</SelectItem>
+                        <SelectItem value="Поддержка сайта">Поддержка сайта</SelectItem>
+                        <SelectItem value="Парсинг">Парсинг</SelectItem>
+                        <SelectItem value="Телеграм бот">Телеграм бот</SelectItem>
+                        <SelectItem value="Бот автоматизации браузера">Бот автоматизации браузера</SelectItem>
+                        <SelectItem value="Бот автоматизации рутинных задач">Бот автоматизации рутинных задач</SelectItem>
+                        <SelectItem value="CRM-системы">CRM-системы</SelectItem>
+                        <SelectItem value="Администрирование">Администрирование</SelectItem>
                         </SelectGroup>
                     </SelectContent>
                     </Select>

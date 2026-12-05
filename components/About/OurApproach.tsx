@@ -1,9 +1,9 @@
 import Link from "next/link"
 import { RiArrowRightLine,RiCompass3Line,RiQuillPenLine,RiHashtag,RiSettings5Line,RiShieldLine } from "@remixicon/react"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
 import { Button } from "../ui/button"
-import SubmitRequest from "@/components/SubmitRequest"
+import SubmitRequest from "@/components/Modal/SubmitRequest"
 export default function OurApproach(){
     const btnTrgr=(
         <Button className="text-lg font-semibold flex bg-transparent cursor-pointer

@@ -4,8 +4,8 @@ import Image from "next/image"
 import ava01 from "@/public/ava01.png"
 import ava02 from "@/public/ava02.png"
 import ava03 from "@/public/ava03.png"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
 export default function Reviews(){
     return(
         <section className="flex flex-col my-5 mt-[50px] mb-10 mx-3">

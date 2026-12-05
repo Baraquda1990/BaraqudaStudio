@@ -1,7 +1,7 @@
 import programmer01 from "@/public/programmer01.jpg"
 import programmer02 from "@/public/programmer02.jpg"
 import Image from "next/image"
-import Typewriter from "../Typewriter"
+import Typewriter from "../Animate/Typewriter"
 export default function OurTeam(){
     return(
         <section className="flex flex-col my-5 mt-[50px] mx-3">

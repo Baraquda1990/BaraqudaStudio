@@ -1,8 +1,8 @@
 import Link from "next/link"
 import { RiArrowRightLine,RiComputerLine,RiShoppingCart2Line,RiDatabase2Line,RiSmartphoneLine,RiTelegram2Line,
     RiLinksLine,RiSettings5Line } from "@remixicon/react"
-import Typewriter from "../Typewriter"
-import SubmitRequest from "@/components/SubmitRequest"
+import Typewriter from "../Animate/Typewriter"
+import SubmitRequest from "@/components/Modal/SubmitRequest"
 import { Button } from "../ui/button"
 export default function Competence(){
     return(

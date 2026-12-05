@@ -1,6 +1,6 @@
 import FrequentlyAskedQuestionsSideA from "./FrequentlyAskedQuestionsSideA"
 import FrequentlyAskedQuestionsSideB from "./FrequentlyAskedQuestionsSideB"
-import Typewriter from "../Typewriter"
+import Typewriter from "../Animate/Typewriter"
 export default function FrequentlyAskedQuestions() {
   return (
             <section className="flex flex-col my-5 mt-[50px] mb-10 mx-3">

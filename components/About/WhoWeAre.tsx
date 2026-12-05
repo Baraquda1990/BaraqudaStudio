@@ -1,8 +1,8 @@
 import Link from "next/link"
 import Image from "next/image"
 import {RiFocus2Line,RiVipDiamondLine,RiGroupLine,RiArrowRightLine} from "@remixicon/react"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
 export default function WhoWeAre(){
     return(
         <section className="flex flex-col my-5 space-y-4 mt-[50px] mx-3">

@@ -1,10 +1,10 @@
 import Link from "next/link"
 import { RiArrowRightLine,RiTelegram2Fill } from "@remixicon/react"
-import Typewriter from "../Typewriter"
+import Typewriter from "../Animate/Typewriter"
 import { Button } from "../ui/button"
-import SubmitRequest from "@/components/SubmitRequest"
+import SubmitRequest from "@/components/Modal/SubmitRequest"
 export default function Order(){
-    const btnTrgr=(<Button className="xl:text-lg font-semibold flex me-8 px-3 py-3 xl:px-7 xl:py-7 cursor-pointer
+    const btnTrgr=(<Button className="xl:text-lg font-semibold flex me-7 px-7 py-7 cursor-pointer
                     items-center gap-2  bg-[#0073fe] rounded-4xl text-white
                     hover:bg-[#02a8fe] active:bg-[#02a8fe] transition duration-200 transform">Оставить заявку <RiArrowRightLine size={25}/>
                     </Button>)

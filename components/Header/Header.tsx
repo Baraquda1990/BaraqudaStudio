@@ -1,7 +1,7 @@
 import Logo from "./Logo"
 import Menu from "./Menu"
 import ButtonHeader from "./ButtonHeader"
-import ThemeToggle from "../ThemeToggle"
+import ThemeToggle from "./ThemeToggle"
 export default function Header(){
     return(
         <>

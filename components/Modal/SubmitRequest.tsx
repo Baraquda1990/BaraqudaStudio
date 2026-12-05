@@ -1,8 +1,6 @@
 "use client"
-
 import { FormEvent, useState } from "react"
 import { RiArrowRightLine } from "@remixicon/react"
-
 import { Input } from "@/components/ui/input"
 import { Select,SelectContent,SelectGroup,SelectItem,SelectLabel,SelectTrigger,SelectValue } from "@/components/ui/select"
 import { Textarea } from "@/components/ui/textarea"
@@ -24,12 +22,15 @@ export default function SubmitRequest({ buttonTrigger,projectType="",projectDesc
 
     const form = e.currentTarget
     const formData = new FormData(form)
-
+    if (!selectedProject) {
+        toast.error("Выберите тип проекта")
+        return
+      }
     const data = {
       name: formData.get("name"),
       phone: formData.get("phone"),
       email: formData.get("email"),
-      projectType: formData.get("projectType"),
+      projectType: selectedProject,
       description: formData.get("description"),
     }
 
@@ -37,9 +38,15 @@ export default function SubmitRequest({ buttonTrigger,projectType="",projectDesc
       setLoading(true)
 
       const response = await fetch("/api/request",{ method: "POST",headers: {"Content-Type": "application/json",},body: JSON.stringify(data)})
-
+      const result = await response.json()
       if (!response.ok) {
-        throw new Error("Ошибка отправки")
+        const firstError = Object.values(result.errors ?? {})
+            .flat()
+            .find((error): error is string => typeof error === "string");
+
+        throw new Error(
+            firstError || result.message || "Ошибка отправки заявки"
+        )
       }
 
       toast.success("Заявка успешно отправлена!", {
@@ -52,11 +59,16 @@ export default function SubmitRequest({ buttonTrigger,projectType="",projectDesc
       setSelectedDescription(projectDescription)
 
     } catch (error) {
-      toast.error("Ошибка отправки заявки", {
-        description: "Попробуйте ещё раз немного позже.",
-      })
-      console.error(error)
+      console.error("Submit request error:", error);
 
+      toast.error(
+          error instanceof Error
+          ? error.message
+          : "Не удалось отправить заявку",
+          {
+          description: "Попробуйте ещё раз немного позже.",
+          }
+      )
     } finally {
       setLoading(false)
     }

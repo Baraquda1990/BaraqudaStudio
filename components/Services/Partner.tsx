@@ -1,6 +1,6 @@
 import { RiGroupLine,RiFlashlightLine,RiEyeLine,RiShieldLine,RiSettings5Line,RiBarChart2Line } from "@remixicon/react"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
 export default function Partner(){
     return(
         <section className="flex flex-col my-5 mt-[50px] mx-3">

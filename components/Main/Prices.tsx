@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { RiArticleLine,RiBriefcase4Line,RiShoppingCartLine,RiRecycleLine,RiPuzzleLine,RiDatabase2Line,RiTelegram2Line,RiRobot2Line,RiAndroidLine } from "@remixicon/react"
-import Reveal from "../Reveal"
-import Typewriter from "../Typewriter"
+import Reveal from "../Animate/Reveal"
+import Typewriter from "../Animate/Typewriter"
 export default function Prices(){
     return(
         <section className="flex flex-col my-5 space-y-4 mt-[50px] mx-3">

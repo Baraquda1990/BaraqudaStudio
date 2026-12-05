@@ -10,7 +10,7 @@ export type PortfolioCardProps={
 }
 export default function PortfolioCard({imgSrc,cardTitle,cardDesc,href}:PortfolioCardProps) {
   return (
-    <Card className="relative mx-auto w-full max-w-sm pt-0">
+    <Card className="relative mx-auto w-full max-w-sm pt-0 min-h-[280px]">
       <div className="absolute inset-0 z-30 aspect-video" />
       <img
         src={imgSrc}
@@ -26,7 +26,7 @@ export default function PortfolioCard({imgSrc,cardTitle,cardDesc,href}:Portfolio
                 target="_blank" rel="noopener noreferrer"><RiArrowRightLine size={25}/>
             </Link>
         </CardAction>
-        <CardTitle className="font-semibold">{cardTitle}</CardTitle>
+        <CardTitle className="font-normal">{cardTitle}</CardTitle>
         <CardDescription>{cardDesc}</CardDescription>
       </CardHeader>
     </Card>

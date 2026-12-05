@@ -1,5 +1,5 @@
 import { RiBarChartGroupedLine,RiFlashlightLine,RiGroupLine,RiShieldCheckLine} from "@remixicon/react"
-import AnimatedCounter from "../AnimatedCounter"
+import AnimatedCounter from "../Animate/AnimatedCounter"
 export default function Benefit(){
     return(
         <div className="mx-2 md:mx-8">
