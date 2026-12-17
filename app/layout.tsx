@@ -10,7 +10,7 @@ import Footer from "../components/Footer/Footer";
 const manropeHeading = Manrope({subsets:['latin'],variable:'--font-heading'});
 import type { Metadata } from "next"
 const montserrat = Montserrat({subsets:['latin'],variable:'--font-sans'})
-
+import Script from "next/script";
 const fontMono = Geist_Mono({
   subsets: ["latin"],
   variable: "--font-mono",
@@ -138,6 +138,18 @@ export default function RootLayout({
       className={cn("antialiased", fontMono.variable, "font-sans", montserrat.variable, manropeHeading.variable)}
     >
       <body className="bg-[#eff6fc] dark:bg-[#323334] min-h-screen flex flex-col">
+      <Script
+        src="https://www.googletagmanager.com/gtm.js?id=GTM-NPH5CMLQ"
+        strategy="afterInteractive"
+      />
+
+      <Script id="google-tag-manager" strategy="afterInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        `}
+      </Script>
         <ThemeProvider>
           <HeaderMobile/>
           <Header/>
