@@ -1,6 +1,4 @@
-import Link from "next/link"
-import Image from "next/image"
-import {RiFocus2Line,RiVipDiamondLine,RiGroupLine,RiArrowRightLine} from "@remixicon/react"
+import {RiFocus2Line,RiVipDiamondLine,RiGroupLine} from "@remixicon/react"
 import Reveal from "../Animate/Reveal"
 import Typewriter from "../Animate/Typewriter"
 export default function WhoWeAre(){

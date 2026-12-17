@@ -1,4 +1,3 @@
-import Link from "next/link"
 import { RiArrowRightLine,RiCompass3Line,RiQuillPenLine,RiHashtag,RiSettings5Line,RiShieldLine } from "@remixicon/react"
 import Reveal from "../Animate/Reveal"
 import Typewriter from "../Animate/Typewriter"

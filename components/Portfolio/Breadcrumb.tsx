@@ -1,5 +1,3 @@
-import Link from "next/link"
-
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -8,7 +6,7 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb"
-const SITE_URL = "https://ВАШ-ДОМЕН.kz"
+const SITE_URL = "https://baraqudastudio.kz"
 export default function BreadcrumbPortfolio() {
 const jsonLd = {
 "@context": "https://schema.org",

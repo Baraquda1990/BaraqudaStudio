@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "консультация по разработке сайта",
   ],
   alternates: {
-    canonical: `урл_сайта/contacts`,
+    canonical: `https://baraqudastudio.kz/contacts`,
   },
   openGraph: {
     title: "Контакты — baraquda studio",
@@ -52,14 +52,14 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "@id": "https://ВАШ-ДОМЕН.kz/contacts#contactpage",
+  "@id": "https://baraqudastudio.kz/contacts#contactpage",
   name: "Контакты — baraquda studio",
   description:
     "Свяжитесь с baraquda studio для обсуждения разработки сайтов, приложений и автоматизации бизнеса.",
-  url: "https://ВАШ-ДОМЕН.kz/contacts",
+  url: "https://baraqudastudio.kz/contacts",
   mainEntity: {
     "@type": "Organization",
-    "@id": "https://ВАШ-ДОМЕН.kz/#organization",
+    "@id": "https://baraqudastudio.kz/#organization",
     name: "baraquda studio",
     telephone: "+77751843819",
     email: "damir.gilmanov2015@yandex.ru",

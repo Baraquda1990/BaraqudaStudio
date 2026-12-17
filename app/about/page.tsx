@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     "IT решения для бизнеса",
   ],
   alternates: {
-    canonical: `урл_сайта/about`,
+    canonical: `https://baraqudastudio.kz/about`,
   },
 
   openGraph: {
@@ -56,14 +56,14 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "@id": "https://ВАШ-ДОМЕН.kz/about#aboutpage",
+  "@id": "https://baraqudastudio.kz/about#aboutpage",
   name: "О нас — baraquda studio",
   description:
     "Познакомьтесь с baraquda studio — командой специалистов по веб-разработке, дизайну и автоматизации бизнеса. Более 7 лет опыта и 50+ реализованных проектов.",
-  url: "https://ВАШ-ДОМЕН.kz/about",
+  url: "https://baraqudastudio.kz/about",
   mainEntity: {
     "@type": "Organization",
-    "@id": "https://ВАШ-ДОМЕН.kz/#organization",
+    "@id": "https://baraqudastudio.kz/#organization",
     name: "baraquda studio",
     description:
       "Команда, создающая цифровые решения для развития бизнеса.",

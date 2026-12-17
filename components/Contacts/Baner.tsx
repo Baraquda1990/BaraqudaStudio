@@ -1,7 +1,7 @@
 import Image from "next/image"
 import banerContacts from "@/public/banerContacts.png"
 import BreadcrumbContacts from "./Breadcrumb"
-import {RiShieldLine,RiVipDiamondLine,RiSettings5Line,RiFlashlightLine,RiChat1Line,RiGroupLine,RiTimeLine} from "@remixicon/react"
+import {RiFlashlightLine,RiChat1Line,RiGroupLine,RiTimeLine} from "@remixicon/react"
 import Reveal from "../Animate/Reveal"
 export default function BanerContacts(){
     return(

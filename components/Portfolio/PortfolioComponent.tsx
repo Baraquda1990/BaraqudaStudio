@@ -1,9 +1,5 @@
-import Link from "next/link"
-import { RiArrowRightLine } from "@remixicon/react"
 import DynamicViewer from "./DynamicViewer"
 import Typewriter from "../Animate/Typewriter"
-import { Button } from "../ui/button"
-import SubmitRequest from "@/components/Modal/SubmitRequest"
 import ProjectsModal from "../Main/ProjectsModal"
 export default function PortfolioComponent(){
     return(

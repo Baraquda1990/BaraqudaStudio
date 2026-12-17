@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     "техническая поддержка сайтов",
   ],
   alternates: {
-    canonical: `урл_сайта/services`,
+    canonical: `https://baraqudastudio.kz/services`,
   },
   openGraph: {
     title: "Услуги — baraquda studio",
@@ -57,14 +57,14 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://ВАШ-ДОМЕН.kz/services#service",
+  "@id": "https://baraqudastudio.kz/services#service",
   name: "Услуги baraquda studio",
   description:
     "Разработка корпоративных сайтов, лендингов, интернет-магазинов, мобильных приложений, Telegram-ботов и автоматизация бизнес-процессов.",
-  url: "https://ВАШ-ДОМЕН.kz/services",
+  url: "https://baraqudastudio.kz/services",
   provider: {
     "@type": "Organization",
-    "@id": "https://ВАШ-ДОМЕН.kz/#organization",
+    "@id": "https://baraqudastudio.kz/#organization",
     name: "baraquda studio",
   },
   areaServed: {

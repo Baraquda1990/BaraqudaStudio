@@ -1,5 +1,4 @@
-import Link from "next/link"
-import { RiArrowRightLine,RiComputerLine,RiShoppingCart2Line,RiDatabase2Line,RiSmartphoneLine,RiTelegram2Line,
+import { RiComputerLine,RiShoppingCart2Line,RiDatabase2Line,RiSmartphoneLine,RiTelegram2Line,
     RiLinksLine,RiSettings5Line } from "@remixicon/react"
 import Typewriter from "../Animate/Typewriter"
 import SubmitRequest from "@/components/Modal/SubmitRequest"

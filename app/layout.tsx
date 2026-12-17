@@ -17,7 +17,7 @@ const fontMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-domain.kz"),
+  metadataBase: new URL("https://baraqudastudio.kz"),
 
   title: {
     default: "Разработка сайтов под ключ | Создание веб-сайтов",
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     "создание сайтов Казахстан",
   ],
 
-  authors: [{ name: "Web Development" }],
+  authors: [{ name: "Damir Gilmanov" }],
 
-  creator: "Web Development",
+  creator: "Damir Gilmanov",
 
   alternates: {
     canonical: "/",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ru_RU",
     url: "/",
-    siteName: "Web Development",
+    siteName: "Baraquda Studio",
     title: "Разработка сайтов под ключ | Создание веб-сайтов",
     description:
       "Создаем современные сайты для развития бизнеса: лендинги, корпоративные сайты, интернет-магазины и веб-приложения.",
@@ -98,10 +98,10 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://ВАШ-ДОМЕН.kz/#organization",
+      "@id": "https://baraqudastudio.kz/#organization",
       name: "baraquda studio",
-      url: "https://ВАШ-ДОМЕН.kz",
-      logo: "https://ВАШ-ДОМЕН.kz/logo.png",
+      url: "https://baraqudastudio.kz",
+      logo: "https://baraqudastudio.kz/logo.png",
       description:
         "Разработка сайтов, мобильных приложений и автоматизация бизнес-процессов.",
       email: "damir.gilmanov2015@yandex.ru",
@@ -115,11 +115,11 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://ВАШ-ДОМЕН.kz/#website",
-      url: "https://ВАШ-ДОМЕН.kz",
+      "@id": "https://baraqudastudio.kz/#website",
+      url: "https://baraqudastudio.kz",
       name: "baraquda studio",
       publisher: {
-        "@id": "https://ВАШ-ДОМЕН.kz/#organization",
+        "@id": "https://baraqudastudio.kz/#organization",
       },
       inLanguage: "ru",
     },

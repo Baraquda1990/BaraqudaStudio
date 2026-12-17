@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { RiArrowRightLine,RiPhoneLine,RiMailLine,RiTelegram2Line,RiMapPinLine,RiBubbleChartLine,
-    RiInstagramLine,RiYoutubeLine,RiBehanceLine,RiGlobalLine,RiWhatsappLine,RiMailSendLine } from "@remixicon/react"
+    RiWhatsappLine,RiMailSendLine } from "@remixicon/react"
 import Reveal from "../Animate/Reveal"
 import Typewriter from "../Animate/Typewriter"
 import { Button } from "../ui/button"

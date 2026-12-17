@@ -1,5 +1,3 @@
-import { RiArrowRightLine } from "@remixicon/react"
-import Link from "next/link"
 import Image from "next/image"
 import ava01 from "@/public/ava01.png"
 import ava02 from "@/public/ava02.png"

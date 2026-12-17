@@ -1,4 +1,3 @@
-import Link from "next/link"
 import { RiBarChartFill,RiTrophyLine,RiGroupLine,RiTimeLine } from "@remixicon/react"
 import Reveal from "../Animate/Reveal"
 import AnimatedCounter from "../Animate/AnimatedCounter"

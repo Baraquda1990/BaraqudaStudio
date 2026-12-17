@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "цифровые решения для бизнеса",
   ],
   alternates: {
-    canonical: `урл_сайта/portfolio`,
+    canonical: `https://baraqudastudio.kz/portfolio`,
   },
   openGraph: {
     title: "Портфолио — baraquda studio",

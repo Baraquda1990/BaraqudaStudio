@@ -2,7 +2,7 @@
 import { FormEvent, useState } from "react"
 import { RiArrowRightLine } from "@remixicon/react"
 import { Input } from "@/components/ui/input"
-import { Select,SelectContent,SelectGroup,SelectItem,SelectLabel,SelectTrigger,SelectValue,} from "@/components/ui/select"
+import { Select,SelectContent,SelectGroup,SelectItem,SelectTrigger,SelectValue,} from "@/components/ui/select"
 import { Textarea } from "@/components/ui/textarea"
 import { Button } from "../ui/button"
 import { toast } from "sonner"
