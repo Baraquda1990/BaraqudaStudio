@@ -67,8 +67,10 @@ export async function POST(request: NextRequest) {
     const safeDescription = escapeHtml(description || "Не указано");
 
     const { data, error } = await resend.emails.send({
-      from: "Website <onboarding@resend.dev>",
-      to: process.env.CONTACT_EMAIL,
+      from: "Baraquda Studio <noreply@baraqudastudio.kz>",
+      to: [process.env.CONTACT_EMAIL, process.env.CONTACT_EMAIL_RESERF].filter(
+        (email): email is string => Boolean(email)
+      ),
       subject: `Новая заявка от ${name}`,
       html: `
         <h2>Новая заявка с сайта</h2>
